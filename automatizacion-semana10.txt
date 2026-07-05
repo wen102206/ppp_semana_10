@@ -1,0 +1,7 @@
+Evento: El estado de una incidencia cambia a "Resuelta".
+
+Acción: Enviar una notificación automática a Telegram al equipo de veeduría.
+
+Mensaje: "Una incidencia fue marcada como resuelta. Verificar el cierre del caso en el sistema."
+
+Información que no debe enviarse: Nombres completos, documentos de identidad, direcciones, teléfonos, contraseñas ni cualquier otro dato personal o confidencial.
